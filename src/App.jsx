@@ -3,17 +3,14 @@ import {
   Navigate,
   RouterProvider,
 } from "react-router-dom";
+import AboutRoute from "./routes/AboutRoute";
+import ContactRoute from "./routes/ContactRoute";
+import DonateRoute from "./routes/DonateRoute";
+import FaqRoute from "./routes/FaqRoute";
+import HomeRoute from "./routes/HomeRoute";
+import RegistrationRoute from "./routes/RegistrationRoute";
+import StaffRoute from "./routes/StaffRoute";
 import SiteLayout from "./components/site/SiteLayout";
-
-const PlaceholderRoute = ({ title, summary }) => (
-  <section className="route-placeholder">
-    <div className="container route-placeholder__inner">
-      <p className="route-placeholder__eyebrow">Phase 2 shell foundation</p>
-      <h1>{title}</h1>
-      <p>{summary}</p>
-    </div>
-  </section>
-);
 
 const router = createBrowserRouter([
   {
@@ -22,66 +19,31 @@ const router = createBrowserRouter([
     children: [
       {
         index: true,
-        element: (
-          <PlaceholderRoute
-            title="Camp Indigo Point"
-            summary="The route shell is now in place. Phase 2 plan 02 will replace this placeholder with the audience gateway homepage."
-          />
-        ),
+        element: <HomeRoute />,
       },
       {
         path: "about",
-        element: (
-          <PlaceholderRoute
-            title="About Camp"
-            summary="This route is registered and ready for centralized content wiring in the next task."
-          />
-        ),
+        element: <AboutRoute />,
       },
       {
         path: "registration",
-        element: (
-          <PlaceholderRoute
-            title="Registration"
-            summary="This route is registered and will be connected to the registration content module next."
-          />
-        ),
+        element: <RegistrationRoute />,
       },
       {
         path: "donate",
-        element: (
-          <PlaceholderRoute
-            title="Donate"
-            summary="This route is registered and ready for donor-focused content composition in the next task."
-          />
-        ),
+        element: <DonateRoute />,
       },
       {
         path: "staff",
-        element: (
-          <PlaceholderRoute
-            title="Staff"
-            summary="This route is registered and ready for staff content wiring in the next task."
-          />
-        ),
+        element: <StaffRoute />,
       },
       {
         path: "faq",
-        element: (
-          <PlaceholderRoute
-            title="FAQ"
-            summary="This route is registered and ready for FAQ module wiring in the next task."
-          />
-        ),
+        element: <FaqRoute />,
       },
       {
         path: "contact",
-        element: (
-          <PlaceholderRoute
-            title="Contact"
-            summary="This route is registered and ready for contact content wiring in the next task."
-          />
-        ),
+        element: <ContactRoute />,
       },
       {
         path: "*",
