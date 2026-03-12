@@ -96,6 +96,18 @@ h6 {
   font-family: var(--font-serif);
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* Common Layouts */
 .container {
   max-width: var(--spacing-container);
@@ -797,6 +809,7 @@ body.dark-mode .btn-secondary:hover {
   }
 
   .home-hero__actions .btn,
+  .page-hero__copy .btn,
   .audience-path-card__actions a,
   .mobile-nav__section--actions .btn {
     width: 100%;
