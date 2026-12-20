@@ -17,11 +17,10 @@ const isPage = d.image && d.image.height > d.image.width;
 <Base title={d.title} current="/work" description={d.tagline}>
   <header class="page-head">
     <div class="wrap">
-      <p class="label gold"><a href={`/work#${d.area}`} style="text-decoration:none">Work · {area?.name}</a></p>
       <div class="title-row"><h1>{d.title}</h1><span class="he" lang="he" aria-hidden="true">{area?.he}</span></div>
       <hr class="rule" />
       <p class="lede">{d.tagline}</p>
-      <p class="status-line">{d.status}</p>
+      <p class="status-line"><a href={`/work#${d.area}`}>{area?.name}</a>. {d.status}</p>
       {(d.url || d.repo) && (
         <div class="btns">
           {d.url && <a class="btn solid" href={d.url}>{d.urlLabel ?? "Visit"}</a>}

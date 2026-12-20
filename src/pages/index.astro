@@ -16,20 +16,18 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
 ---
 <Base>
   <section class="hero">
-    <div class="wrap cols">
-      <div>
-        <p class="label gold">Central Reform Congregation · St. Louis</p>
-        <h1>A rabbi who <em>builds.</em></h1>
-        <p class="lede">I lead prayer, teach Torah and sing with the house band at Central Reform Congregation. I also make the things my congregation prays from, learns with and uses to look after each other, and I share them so other communities can use them too.</p>
-        <div class="btns">
-          <a class="btn solid" href="/work">See the work</a>
-          <a class="btn" href="/press">Press & speaking</a>
-        </div>
-      </div>
-      <div class="portrait">
-        <Image src={portrait} alt="Rabbi Daniel Bogard, smiling, outdoors." widths={[400, 700, 860]} sizes="(max-width: 860px) 20rem, 420px" loading="eager" />
+    <div class="copy">
+      <h1>A rabbi who builds.</h1>
+      <p class="lede">I lead prayer, teach Torah and sing with the house band at Central Reform Congregation. I also make the things my congregation prays from, learns with and uses to look after each other, and I share them so other communities can use them too.</p>
+      <div class="btns">
+        <a class="btn solid" href="/work">See the work</a>
+        <a class="btn" href="/press">Press & speaking</a>
       </div>
     </div>
+    <figure>
+      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling, outdoors." widths={[480, 800, 1049]} sizes="(max-width: 860px) 100vw, 46vw" loading="eager" fetchpriority="high" />
+      <figcaption class="nameplate"><strong>Rabbi Daniel Bogard</strong><span>Central Reform Congregation, St. Louis</span></figcaption>
+    </figure>
   </section>
 
   <section class="section">
@@ -37,20 +35,20 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
       <Margin label="Now" he="עכשיו" />
       <div class="now">
         <article>
-          <span class="label">January 12 – June 1, 2027</span>
           <h3>The Story of Us</h3>
+          <span class="when">January 12 – June 1, 2027</span>
           <p>A new cycle of my course on the biography of the Jewish story. Tuesdays on Zoom, free and open to everyone.</p>
           <a class="more" href="https://storyofus.centralreform.org">storyofus.centralreform.org</a>
         </article>
         <article>
-          <span class="label">February 13–20, 2027</span>
           <h3>CRC Week of Music</h3>
+          <span class="when">February 13–20, 2027</span>
           <p>Eight days of song, Shabbat and community across St. Louis, in its second year.</p>
           <a class="more" href="https://www.weekofmusic.org">weekofmusic.org</a>
         </article>
         <article>
-          <span class="label">Since 2026</span>
           <h3>CCAR Task Force on AI</h3>
+          <span class="when">Since 2026</span>
           <p>Helping the Reform rabbinate think through what these tools are for, and what they are not for.</p>
           <a class="more" href="/ai">AI & the rabbinate</a>
         </article>
@@ -64,7 +62,6 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
       <div>
         <div class="feature">
           <div>
-            <span class="label gold">Prayer</span>
             <h3>{lead.data.title}</h3>
             <p class="muted">{lead.data.tagline}</p>
             <p>Three volumes so far: Friday night, Shabbat morning and a machzor for Rosh Hashanah. Fully pointed Hebrew, a transliteration to sing from beside every line, new translations, and a margin that tells a latecomer where we are.</p>
@@ -74,7 +71,7 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
             <Image src={siddur} alt={lead.data.imageAlt ?? ""} widths={[480, 760, 910]} sizes="(max-width: 860px) 92vw, 500px" />
           </a>
         </div>
-        <div class="cards">
+        <div class="rows">
           {rest.map((p) => <ProjectCard project={p} />)}
         </div>
         <p style="margin-top:2rem"><a class="more" href="/work">All {all.length} projects, by what they are for</a></p>
@@ -86,8 +83,8 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
     <div class="wrap grid">
       <Margin label="AI & the rabbinate" />
       <div>
-        <h2>The tools are new. The questions are old.</h2>
-        <p class="lede" style="margin-top:1rem">Almost everything here was built in conversation with an AI model. That has made me a teacher of other clergy and Jewish educators who want to do the same, and a participant in the argument about where these tools belong in religious life.</p>
+        <p class="standfirst">The tools are new. The questions are old.</p>
+        <p class="lede">Almost everything here was built in conversation with an AI model. That has made me a teacher of other clergy and Jewish educators who want to do the same, and a participant in the argument about where these tools belong in religious life.</p>
         <p><a class="more" href="/ai">How I use it, what I teach, and my rules</a></p>
       </div>
     </div>
@@ -97,8 +94,8 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
     <div class="wrap grid">
       <Margin label="Justice" he="צדק" />
       <div>
-        <h2>Missouri is our home.</h2>
-        <p class="lede" style="margin-top:1rem">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
+        <p class="standfirst">Missouri is our home.</p>
+        <p class="lede">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
         <p><a class="more" href="/justice">The advocacy, and the camp</a></p>
       </div>
     </div>
