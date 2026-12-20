@@ -17,4 +17,4 @@ facts:
     v: PDF, Word and Google Docs
 ---
 
-Describe what you want to teach, and it finds the texts, pulls them from Sefaria in Hebrew and English, and lays out a sheet you can rearrange and edit before you hand it to a class.
+This one is for educators and clergy getting ready to teach. You describe what you want to teach, and it finds the texts, pulls them from Sefaria in Hebrew and English, and lays out a source sheet. You can rearrange and edit the sheet before you hand it to a class, and export it as a PDF, a Word file or a Google Doc.

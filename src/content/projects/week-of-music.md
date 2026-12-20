@@ -1,7 +1,7 @@
 ---
 title: CRC Week of Music
 area: music
-tagline: Eight days of song, Shabbat and community across St. Louis.
+tagline: The website for CRC's Week of Music, eight days of music across St. Louis.
 status: Second year, February 13–20, 2027
 year: "2026"
 url: https://www.weekofmusic.org
@@ -12,4 +12,4 @@ facts:
     v: Come sing. Come play. Come listen.
 ---
 
-The website for Central Reform Congregation's Week of Music, which brings visiting Jewish musicians together with the CRC House Band for a week of concerts, workshops and services. A compilation recorded during the first year is on its way.
+This is the website for Central Reform Congregation's Week of Music. Visiting Jewish musicians join the CRC House Band for concerts, workshops and services. This is its second year, and a compilation recorded during the first year is on its way.

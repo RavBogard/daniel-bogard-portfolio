@@ -9,41 +9,41 @@ const civic = (await getCollection("projects")).filter((p) => ["promo-dashboard"
 <Base title="Justice" current="/justice" description="Rabbi Daniel Bogard's advocacy for trans kids and their families in Missouri, and Camp Indigo Point, the summer camp he co-founded for LGBTQ+ youth.">
   <header class="page-head">
     <div class="wrap">
-      <div class="title-row"><h1>Missouri is our home.</h1><span class="he" lang="he" aria-hidden="true">צדק</span></div>
-      <hr class="rule" />
-      <p class="lede">I'm a rabbi and the parent of a trans kid. When Missouri's legislature began writing laws about children like mine, I started driving to Jefferson City to tell them who they were talking about.</p>
+      <h1>Missouri is our home.</h1>
+      <span class="word he" lang="he" aria-hidden="true">צדק</span>
+      <div class="head-body"><p class="lede">I'm a rabbi and the parent of a trans kid. When Missouri's legislature began writing laws about children like mine, I started driving to Jefferson City to tell them who they were talking about.</p></div>
     </div>
   </header>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec split">
       <Margin label="Testimony" />
-      <div class="prose">
-        <p>From 2022 through 2024 I testified against bill after bill aimed at trans young people: bans on health care, on sports, on which bathroom a child may use. In 2023 alone I made the trip a dozen times. I spoke as a father, and as a rabbi whose tradition does not agree that these laws protect anyone.</p>
-        <p>Religious freedom belongs to families like ours too. That testimony has since been cited in legal scholarship on gender-affirming care and the free exercise of religion.</p>
+      <div class="sec-body prose">
+        <p>I started making that drive in 2022. The bills were about trans young people: whether they could get health care, whether they could play on a team, which bathroom a child was allowed to use. Every one of those bills was aimed at somebody's kid, and one of those kids is mine.</p>
+        <p>So I testified, against bill after bill, and the legislature keeps writing them. In 2023 alone I made the trip a dozen times.</p>
+        <p>Mostly I go as a dad, and what I ask is not complicated. I ask the people writing these laws to leave my family alone. I also go as a rabbi, because my tradition does not agree that these laws protect anyone, and because religious freedom belongs to families like ours too. That testimony has since been cited in legal scholarship on gender-affirming care and the free exercise of religion.</p>
       </div>
     </div>
   </section>
 
-  <section class="section tint">
-    <div class="wrap grid">
+  <section class="section green">
+    <div class="wrap sec split">
       <Margin label="Camp Indigo Point" />
-      <div class="prose">
-        <p class="standfirst">A summer where nobody has to explain themselves.</p>
-        <p>In 2022, with Shira Berkowitz, I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. It is an ordinary summer camp, and that is the point.</p>
-        <p>The camp has filled every summer since.</p>
+      <div class="sec-body prose">
+        <p>In 2022 Shira Berkowitz and I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. It's a regular summer camp, and it's a summer where nobody has to explain themselves.</p>
+        <p>It has filled every summer since we started.</p>
         <p><a class="more" href="https://www.campindigopoint.org">campindigopoint.org</a></p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec wide">
       <Margin label="Also" />
-      <div class="trio">
+      <div class="sec-body trio ticked">
         <div class="item">
           <h3>Keshet's Landres Courage for Dignity Award</h3>
-          <p>Received in 2023 with Rabbi Karen Kriger Bogard, for our family's advocacy.</p>
+          <p>In 2023 Keshet gave this to my wife, Rabbi Karen Kriger Bogard, and me, for our family's advocacy.</p>
         </div>
         {civic.map((p) => (
           <div class="item">
@@ -56,9 +56,9 @@ const civic = (await getCollection("projects")).filter((p) => ["promo-dashboard"
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec wide">
       <Margin label="Coverage" />
-      <ul class="press-list">
+      <ul class="sec-body press-list">
         {press.map((p) => (
           <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
         ))}

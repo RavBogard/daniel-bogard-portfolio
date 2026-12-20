@@ -24,8 +24,8 @@ const ogImage = new URL("/og-image.png", Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0C1511" media="(prefers-color-scheme: dark)" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +38,7 @@ const ogImage = new URL("/og-image.png", Astro.site);
       </div>
     </header>
     <main id="main"><slot /></main>
-    <footer class="site-foot">
+    <footer class="site-foot green">
       <div class="wrap cols">
         <div>
           <a class="brand" href="/">Rabbi Daniel Bogard</a>

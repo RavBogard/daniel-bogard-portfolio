@@ -9,105 +9,104 @@ import siddur from "../assets/siddur-31.jpg";
 import { PRESS } from "../data/site";
 
 const all = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
-const featured = all.filter((p) => p.data.featured);
-const lead = featured[0];
-const rest = featured.slice(1);
-const outlets = [...new Set(PRESS.map((p) => p.outlet))];
+const books = all.find((p) => p.id === "shirei-tfilah")!;
+const built = ["centralreform-live", "crc-torah", "overlays"].map((id) => all.find((p) => p.id === id)!);
+// Outlets that reported on him. Law reviews that cite him and the Keshet award are on the Press page.
+const notCoverage = ["Georgetown Law Journal", "Boston University Law Review", "Keshet"];
+const outlets = [...new Set(PRESS.map((p) => p.outlet))].filter((o) => !notCoverage.includes(o));
 ---
 <Base>
-  <section class="hero">
-    <div class="copy">
-      <h1>Taking care of people. Working for a better world.</h1>
-      <p class="lede">I'm a rabbi at Central Reform Congregation in St. Louis. I stand up for trans kids and their families in Missouri, I lead a congregation that sings, and I build the prayerbooks and software we use. It is all the same work.</p>
-      <ul class="strands">
-        <li><a href="/justice"><strong>Justice</strong><span>Testifying in Jefferson City, and a summer camp for LGBTQ+ kids.</span></a></li>
-        <li><a href="/rabbi"><strong>Prayer & music</strong><span>Services you can sing, with the CRC House Band.</span></a></li>
-        <li><a href="/work"><strong>Things I build</strong><span>Prayerbooks, study tools and software for congregational life.</span></a></li>
-      </ul>
+  <section class="hero green">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>I'm Daniel Bogard</h1>
+        <p class="lede">I'm a rabbi at Central Reform Congregation in St. Louis, and I'm the parent of a trans kid in Missouri. That second part has sent me to Jefferson City again and again to ask the legislature to leave my family alone. The rest of the time I'm leading a congregation that sings, sitting with people on their hard days, and making whatever we turn out to need, which is mostly prayerbooks and some software.</p>
+      </div>
     </div>
-    <figure>
-      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling." widths={[480, 890]} sizes="(max-width: 860px) 100vw, 46vw" loading="eager" fetchpriority="high" />
-      <figcaption class="nameplate"><strong>Rabbi Daniel Bogard</strong><span>Central Reform Congregation, St. Louis</span></figcaption>
+    <figure class="hero-portrait">
+      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling." widths={[480, 845]} sizes="(max-width: 900px) 80vw, 50vw" loading="eager" decoding="sync" fetchpriority="high" />
     </figure>
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec split">
       <Margin label="Justice" he="צדק" />
-      <div>
+      <div class="sec-body">
         <p class="standfirst">Missouri is our home.</p>
-        <p class="lede">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
-        <p><a class="more" href="/justice">The advocacy, and the camp</a></p>
+        <p class="lede">My kid is trans, and our state's legislature keeps writing laws aimed at him. So I get in the car and drive to Jefferson City, because I want the people voting on those bills to have met a family they're voting on. In 2023 I made that drive a dozen times.</p>
+        <div class="prose">
+          <p>In 2022 Shira Berkowitz and I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. And for the staff at PROMO, Missouri's LGBTQ+ advocacy organization, I built <a href="/work/promo-dashboard">a dashboard with a sourced profile of every legislator in the state</a>.</p>
+          <p><a class="more" href="/justice">The testimony and the camp</a></p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap grid">
-      <Margin label="Now" he="עכשיו" />
-      <div class="now">
-        <article>
-          <h3>The Story of Us</h3>
-          <span class="when">January 12 – June 1, 2027</span>
-          <p>A new cycle of my course on the biography of the Jewish story. Tuesdays on Zoom, free and open to everyone.</p>
-          <a class="more" href="https://storyofus.centralreform.org">storyofus.centralreform.org</a>
-        </article>
-        <article>
-          <h3>CRC Week of Music</h3>
-          <span class="when">February 13–20, 2027</span>
-          <p>Eight days of song, Shabbat and community across St. Louis, in its second year.</p>
-          <a class="more" href="https://www.weekofmusic.org">weekofmusic.org</a>
-        </article>
-        <article>
-          <h3>CCAR Task Force on AI</h3>
-          <span class="when">Since 2026</span>
-          <p>Helping the Reform rabbinate think through what these tools are for, and what they are not for.</p>
-          <a class="more" href="/ai">AI & the rabbinate</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap grid">
-      <Margin label="The work" he="מלאכה" />
-      <div>
+  <section class="section wash open">
+    <div class="wrap sec wide">
+      <Margin label="Prayer & music" he="שירה" />
+      <div class="sec-body">
+        <div class="prose">
+          <p>On Friday nights I lead Shir Shabbat, CRC's musical service, with the CRC House Band. I think a room full of people singing together prays differently than a room being sung at, and a lot of my week goes into getting more of us singing.</p>
+          <p>The second CRC Week of Music is February 13–20, 2027. Visiting Jewish musicians join the House Band for eight days of concerts and workshops and services, all over St. Louis. Come sing. Come play. Come listen. <a href="https://www.weekofmusic.org">weekofmusic.org</a></p>
+        </div>
         <div class="feature">
-          <div>
-            <h3>{lead.data.title}</h3>
-            <p class="muted">{lead.data.tagline}</p>
-            <p>Three volumes so far: Friday night, Shabbat morning and a machzor for Rosh Hashanah. Fully pointed Hebrew, a transliteration to sing from beside every line, new translations, and a margin that tells a latecomer where we are.</p>
-            <a class="more" href={`/work/${lead.id}`}>About the prayerbooks</a>
+          <div class="feature-text">
+            <h3>{books.data.title}</h3>
+            <p>This is the book the congregation sings from. There are three volumes so far: Friday night, Shabbat morning, and a machzor (a High Holy Day prayerbook) for Rosh Hashanah. Every line of Hebrew has its vowels and sits next to a transliteration you can sing from, the English translations are new, and a margin on each page tells a latecomer where we are.</p>
+            <a class="more" href={`/work/${books.id}`}>About the prayerbooks</a>
           </div>
-          <a class="page-img" href={`/work/${lead.id}`}>
-            <Image src={siddur} alt={lead.data.imageAlt ?? ""} widths={[480, 760, 910]} sizes="(max-width: 860px) 92vw, 500px" />
+          <a class="page-img" href={`/work/${books.id}`}>
+            <Image src={siddur} alt={books.data.imageAlt ?? ""} widths={[560, 840, 1120]} sizes="(max-width: 900px) 92vw, 560px" />
           </a>
+          <p class="after"><a class="more" href="/rabbi">More about my rabbinate</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section">
+    <div class="wrap pair">
+      <section>
+        <Margin label="Taking care of people" he="חסד" />
+        <div class="prose">
+          <p class="lede">The center of this job is still a phone call on a yahrzeit (the anniversary of a death), a visit to the hospital, standing with a family at a grave.</p>
+          <p>I made an app called <a href="/work/chesed">Chesed</a> so that I don't forget who needs that call today.</p>
+        </div>
+      </section>
+      <section>
+        <Margin label="Teaching" he="לימוד" />
+        <div class="prose">
+          <p>On January 12, 2027 I start a new cycle of The Story of Us, my course on the biography of the Jewish story. It meets Tuesdays on Zoom through June 1, and it's free and open to everyone.</p>
+          <p><a class="more" href="https://storyofus.centralreform.org">storyofus.centralreform.org</a></p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="section wash">
+    <div class="wrap sec wide">
+      <Margin label="Things I build" he="מלאכה" />
+      <div class="sec-body">
+        <div class="prose">
+          <p>Most of what I build starts with somebody at CRC who needs something. The band needs charts to play from, and a kid getting ready for a bar or bat mitzvah needs to learn a Torah portion, and the people joining services from home need to see the words.</p>
         </div>
         <div class="rows">
-          {rest.map((p) => <ProjectCard project={p} />)}
+          {built.map((p) => <ProjectCard project={p} />)}
         </div>
-        <p style="margin-top:2rem"><a class="more" href="/work">All {all.length} projects, by what they are for</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section tint">
-    <div class="wrap grid">
-      <Margin label="AI & the rabbinate" />
-      <div>
-        <p class="standfirst">The tools are new. The questions are old.</p>
-        <p class="lede">Almost everything here was built in conversation with an AI model. That has made me a teacher of other clergy and Jewish educators who want to do the same, and a participant in the argument about where these tools belong in religious life.</p>
-        <p><a class="more" href="/ai">How I use it, what I teach, and my rules</a></p>
+        <p class="after"><a class="more" href="/work">All {all.length} projects</a></p>
+        <p>I build these with AI tools, and I've written about <a href="/ai">how I use them and the rules I keep</a>.</p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap grid">
-      <Margin label="Coverage" />
-      <div>
-        <p class="outlets">{outlets.map((o) => <span>{o}</span>)}</p>
-        <p style="margin-top:1.6rem"><a class="more" href="/press">Press, bio and speaking</a></p>
+    <div class="wrap sec split">
+      <Margin label="Press & contact" />
+      <div class="sec-body">
+        <p>Reporters have written about my family's advocacy, and about a few of the projects, in</p>
+        <p class="outlets">{outlets.map((o) => <><span>{o}</span>{" "}</>)}</p>
+        <p class="after"><a class="more" href="/press">Press, bio and speaking</a></p>
       </div>
     </div>
   </section>

@@ -5,7 +5,7 @@ export const SITE = {
   title: "Rabbi Daniel Bogard",
   role: "Rabbi at Central Reform Congregation, St. Louis",
   description:
-    "Rabbi Daniel Bogard of Central Reform Congregation in St. Louis: advocacy for trans kids and their families in Missouri, a congregation that sings, and the prayerbooks and software he builds for congregational life.",
+    "Rabbi Daniel Bogard of Central Reform Congregation in St. Louis. He advocates for trans kids and their families in Missouri, leads a congregation that sings, and makes prayerbooks and software for it.",
   // Set an address here and a contact link appears on the Press page and in the footer.
   email: "",
   crc: "https://www.centralreform.org",
@@ -28,12 +28,12 @@ export const NAV = [
 
 // The order here is the order areas appear on the Work page.
 export const AREAS = [
-  { id: "prayer", name: "Prayer", he: "תפילה", blurb: "Books a congregation actually holds, and a reader for the ones who forgot theirs." },
-  { id: "torah", name: "Torah", he: "תורה", blurb: "Ways into the weekly reading for students, chanters and the Shabbat morning study table." },
-  { id: "music", name: "Music & worship", he: "שירה", blurb: "What the band reads from, what the livestream shows, and a week of song every winter." },
-  { id: "care", name: "Care", he: "חסד", blurb: "Remembering who is sick, who is grieving and who needs a call today." },
-  { id: "teaching", name: "Teaching", he: "לימוד", blurb: "Courses that stay useful after the class is over." },
-  { id: "civic", name: "Civic", he: "אזרחות", blurb: "Elections and legislatures explained with sources, here and in Israel." },
+  { id: "prayer", name: "Prayer", he: "תפילה", blurb: "Prayerbooks for the congregation to hold, and a reader on your phone for when you forgot yours." },
+  { id: "torah", name: "Torah", he: "תורה", blurb: "Tools for the weekly Torah reading, for students learning to chant it and for the Shabbat morning study table." },
+  { id: "music", name: "Music & worship", he: "שירה", blurb: "What the band reads from and what the livestream shows, plus a week of music that is now in its second year." },
+  { id: "care", name: "Care", he: "חסד", blurb: "Keeping track of who is sick or grieving, and who needs a call today." },
+  { id: "teaching", name: "Teaching", he: "לימוד", blurb: "A course, and a website that keeps every class for afterwards." },
+  { id: "civic", name: "Civic", he: "אזרחות", blurb: "Elections and legislatures, here and in Israel, explained with sources." },
 ] as const;
 
 // `title` is a short description of the piece, shown as plain text (not a quoted headline).

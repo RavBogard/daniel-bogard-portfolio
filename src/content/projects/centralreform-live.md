@@ -1,7 +1,7 @@
 ---
 title: centralreform.live
 area: music
-tagline: The music platform our band plays from. Charts, setlists and monitor mixes, with services planned in conversation with Claude.
+tagline: Where CRC's band keeps its charts and setlists, and what the players read from on stage.
 status: In use every week
 year: "2026"
 url: https://www.centralreform.live
@@ -18,8 +18,8 @@ facts:
     v: More than 140 tools for setlists, charts, scheduling and mixes
 ---
 
-Every Shabbat service at CRC has a setlist: which melody for each prayer, in which key, with which musicians. This is where that lives. It holds the congregation's chart library, builds the setlist, and puts the right chart in front of each player on an iPad, with or without wifi.
+Every Shabbat service at CRC has a setlist, which means somebody has to decide which melody we're singing for each prayer, in what key, and who is playing. We needed one place for all of that. This site holds the congregation's chart library, it's where the week's setlist gets built, and on stage it puts the right chart in front of each player on an iPad, whether or not the wifi is working.
 
-I plan most services by talking with Claude. I ask for Friday night, it drafts the service from what we usually do, reads back only the parts that need a decision, and waits for a yes before anything is saved. The connector is designed to stage and confirm, never to quietly commit a thirty-row service on its own.
+Most weeks I plan the service by talking with Claude. I ask for Friday night and it drafts the service from what we usually do, reads back only the parts that need a decision, and waits for a yes before anything is saved. A service can run to thirty rows, and I don't want that committed quietly on its own.
 
-It also reaches the sound board. A small bridge app talks to the room's digital mixer, so each musician can set their own monitor mix from their iPad without anyone opening a port on the building's network.
+It reaches the sound board too. A small bridge app talks to the room's digital mixer, so musicians can set their own monitor mix from their iPads, and nobody has to open a port on the building's network.

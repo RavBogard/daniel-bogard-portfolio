@@ -4,73 +4,72 @@ import Margin from "../components/Margin.astro";
 import { PRESS } from "../data/site";
 const press = PRESS.filter((p) => p.topic === "ai" || p.topic === "tech");
 ---
-<Base title="AI & the rabbinate" current="/ai" description="How Rabbi Daniel Bogard uses AI in congregational life, the rules he keeps, and what he teaches other clergy and Jewish educators.">
-  <header class="page-head">
+<Base title="AI & the rabbinate" current="/ai" description="How Rabbi Daniel Bogard uses AI in his work at a synagogue, and the sessions he teaches for other clergy and Jewish educators.">
+  <header class="page-head solo">
     <div class="wrap">
-      <h1>The tools are new. The questions are old.</h1>
-      <hr class="rule" />
-      <p class="lede">For the first time, a rabbi with an idea and no engineering team can build the thing. I have spent the last two years finding out what that makes possible in a synagogue, and teaching other clergy and educators to do it themselves.</p>
+      <h1>How I use AI as a rabbi</h1>
+      <div class="head-body"><p class="lede">For the last two years I have been finding out what a rabbi with an idea and no engineering team can build for a synagogue. This page is how I go about it, and what I do with colleagues who want to try it themselves.</p></div>
     </div>
   </header>
 
   <section class="section">
-    <div class="wrap grid">
-      <Margin label="My rules" />
-      <div>
+    <div class="wrap sec split">
+      <Margin label="What I do" />
+      <div class="sec-body">
         <div class="duo">
           <div class="item">
-            <h3>A person decides.</h3>
-            <p>Nothing an AI drafts reaches a congregant until I have read it. The trope engine in CRC Torah won't publish a note of chant until I have listened to it.</p>
+            <h3>I read it first</h3>
+            <p>Nothing an AI drafts goes to a congregant until I have read it. The same goes for chant: the trope engine in CRC Torah (trope is the set of melodies we chant Torah to) won't publish a note until I have listened to it.</p>
           </div>
           <div class="item">
-            <h3>Say what the machine wrote.</h3>
-            <p>Summaries drafted with Claude on the haftarah sheet are marked as such. Study guides that haven't been reviewed say so at the top.</p>
+            <h3>I say what the AI wrote</h3>
+            <p>On the haftarah sheet, the summaries that were drafted with Claude are marked that way, and a study guide I haven't reviewed yet says so at the top.</p>
           </div>
           <div class="item">
-            <h3>Every claim needs a source.</h3>
-            <p>The election briefing requires a source on every sentence and publishes nothing on a day it can't verify them. Historical notes may only cite a fixed bibliography.</p>
+            <h3>Sources</h3>
+            <p>The election briefing needs a source for every sentence, and on a day when it can't verify them it publishes nothing. The historical notes can only cite from a fixed bibliography.</p>
           </div>
           <div class="item">
-            <h3>Private things stay private.</h3>
-            <p>In the pastoral care app, the model sees one message and nothing else about the person. Checks in the code keep student data and licensed texts out of what is shared.</p>
+            <h3>Privacy</h3>
+            <p>In the pastoral care app the model sees one message and nothing else about the person. There are also checks in the code that keep student data and licensed texts out of anything that gets shared.</p>
           </div>
         </div>
-        <p style="margin-top:2rem" class="muted">These aren't aspirations. Each one is enforced in the code of a project on the <a href="/work">Work</a> page.</p>
+        <p class="after small">The projects these come from are on the <a href="/work">Work</a> page.</p>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap grid">
-      <Margin label="In the field" />
-      <div class="trio">
+  <section class="section wash">
+    <div class="wrap sec wide">
+      <Margin label="With colleagues" />
+      <div class="sec-body trio">
         <div class="item">
           <h3>CCAR Task Force on AI</h3>
-          <p>Named in 2026 to the Central Conference of American Rabbis' new task force on artificial intelligence.</p>
+          <p>In 2026 I was named to the Central Conference of American Rabbis' new task force on artificial intelligence.</p>
         </div>
         <div class="item">
-          <h3>Teaching colleagues</h3>
-          <p>Since 2025 I have led sessions for rabbis, cantors and Jewish educators on working with AI, from first prompts to building their own tools.</p>
+          <h3>Teaching</h3>
+          <p>Since 2025 I have led sessions for rabbis, cantors and Jewish educators on working with AI. Some people are writing their first prompts and some are building their own tools.</p>
         </div>
         <div class="item">
           <h3>Sinai and Synapses</h3>
-          <p>Recipient of a grant in its Deepening Jewish Education in the Digital Age program.</p>
+          <p>I received a grant in its Deepening Jewish Education in the Digital Age program.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section tint">
-    <div class="wrap grid">
+  <section class="section green">
+    <div class="wrap sec split">
       <Margin label="For your community" />
-      <div class="prose">
-        <p class="standfirst">Bring this to your staff or your board.</p>
-        <p>I work with clergy teams, educators and lay leaders who want to use these tools well. A session can cover any of these:</p>
+      <div class="sec-body prose">
+        <p class="standfirst">I can come and do this with your staff or your board.</p>
+        <p>I work with clergy teams and educators, and with lay leaders too. A session can cover any of these:</p>
         <ul>
-          <li>What AI is good for in a synagogue, what it is bad for, and how to tell the difference.</li>
+          <li>What AI is good for in a synagogue, and what it is bad at.</li>
           <li>A hands-on workshop where each person leaves with something they built for their own work.</li>
-          <li>Policy and ethics: privacy, attribution, and where a human has to stay in the loop.</li>
-          <li>Adopting what is already open: the prayerbooks, the care app and the overlays are all yours to fork.</li>
+          <li>Privacy, attribution, and where a person has to stay involved.</li>
+          <li>Using what is already open. The prayerbooks, the care app and the overlays can all be forked.</li>
         </ul>
         <p><a class="more" href="/press#contact">Get in touch</a></p>
       </div>
@@ -78,9 +77,9 @@ const press = PRESS.filter((p) => p.topic === "ai" || p.topic === "tech");
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec wide">
       <Margin label="Coverage" />
-      <ul class="press-list">
+      <ul class="sec-body press-list">
         {press.map((p) => (
           <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
         ))}

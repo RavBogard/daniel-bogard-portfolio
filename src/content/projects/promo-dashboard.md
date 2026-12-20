@@ -12,6 +12,6 @@ facts:
     v: Official record, sourced background, and votes on tracked bills
 ---
 
-Advocates walk into a legislator's office knowing less than they should. This gives PROMO's staff one page per legislator: committees and contact details from the official record, researched background where every claim links to its source, and how they voted on the bills PROMO tracks.
+Advocates walk into a legislator's office knowing less than they should. So I built PROMO's staff a page for each legislator. It has their committees and contact details from the official record, researched background where every claim links to its source, and how they voted on the bills PROMO tracks.
 
-Staff can also ask Claude about any legislator, bill or vote through a connector that never shows a person more than they could already see in the app.
+Staff can also ask Claude about any legislator, bill or vote. That goes through a connector, and it never shows a person more than they could already see in the app.

@@ -1,7 +1,7 @@
 ---
 title: CRC Torah
 area: torah
-tagline: Weekly Torah study and chanting for everyone, with a workspace for b'nei mitzvah students, families and tutors.
+tagline: A site for studying and chanting the weekly Torah reading, with a workspace for b'nei mitzvah students, their families and their tutors.
 status: Public beta
 year: "2026"
 url: https://torah.centralreform.org
@@ -18,8 +18,8 @@ facts:
     v: Automated checks keep licensed text and student data out of the code
 ---
 
-A public site for learning the week's Torah reading: the text with commentary from Sefaria on each verse, reference recordings that highlight every word as it is chanted, a tikkun view for practicing without vowels, and booklets you can print.
+This is a public site for learning the week's Torah reading. Each verse has commentary from Sefaria next to it, and there are reference recordings that highlight every word as it is chanted. There's a tikkun view, for practicing without the vowels, and booklets you can print.
 
-Behind sign-in there is a workspace for b'nei mitzvah preparation, where a student, their parents, their tutor and the rabbi can all see the same portion and the same progress.
+Behind the sign-in is a workspace for b'nei mitzvah preparation, where a student, their parents, their tutor and the rabbi can all see the same portion and the same progress.
 
-Two parts are still in the workshop, and the site says so. Study guides for every reading were drafted with Claude and are labeled as not yet reviewed. A trope engine that works out the chant from the cantillation marks, using published melody tables, exists in the code. Its output is not released until I have listened to it.
+Two parts aren't finished, and the site labels them. The study guides for every reading were drafted with Claude and are marked as not yet reviewed. There is also a trope engine in the code, which works out the chant from the trope (the cantillation marks) using published melody tables, and I'm not releasing what it produces until I have listened to it.

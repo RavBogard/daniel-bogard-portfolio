@@ -14,4 +14,4 @@ facts:
     v: Every number sourced and dated. Corrections logged
 ---
 
-The same approach as IsraeliElection.org, pointed at Jefferson City: a probability for every seat, built from past results by district and the year's political environment. The forecast was designed to be locked before polls opened and scored in public against the certified results.
+I took the approach from IsraeliElection.org and pointed it at Jefferson City. There is a probability for every seat, built from past results by district and the year's political environment. The forecast was designed to be locked before the polls opened, and then scored in public against the certified results.
