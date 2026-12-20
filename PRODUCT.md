@@ -25,7 +25,7 @@ Success: a visitor from any of the four audiences finds their part of the story 
 
 ## Positioning
 
-"A rabbi who builds." A working congregational rabbi who makes the prayerbooks, study tools, music software and care tools his own congregation uses, and shares them. The rabbinate leads; the work is shown as how he serves a congregation, organized by what each thing does for people and never by tech stack.
+Taking care of people and working for a better world. Advocacy and social justice lead; music and prayer, and the things he builds, follow as the same work in other forms. (Daniel, 2026-12-20: "A rabbi who builds" is not the centre of who he is.)
 
 A neighboring site could not copy this truthfully: the tools are in weekly use at a real congregation, and the same person leads the service, edits the prayerbook and wrote the software.
 
@@ -80,4 +80,4 @@ Readable by older congregants on a phone. Text contrast at least 4.5:1, keyboard
 - After ten seconds a visitor should remember the person.
 - The site is wrong if it feels too precious or too tech.
 - His face stays in the first screen.
-- Chosen direction: a magazine profile. See DESIGN.md.
+- Chosen direction: a magazine profile, white and black with deep green. See DESIGN.md.

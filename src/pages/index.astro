@@ -4,7 +4,7 @@ import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Margin from "../components/Margin.astro";
 import ProjectCard from "../components/ProjectCard.astro";
-import portrait from "../assets/daniel-portrait.jpg";
+import portrait from "../assets/daniel-cutout.png";
 import siddur from "../assets/siddur-31.jpg";
 import { PRESS } from "../data/site";
 
@@ -17,17 +17,29 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
 <Base>
   <section class="hero">
     <div class="copy">
-      <h1>A rabbi who builds.</h1>
-      <p class="lede">I lead prayer, teach Torah and sing with the house band at Central Reform Congregation. I also make the things my congregation prays from, learns with and uses to look after each other, and I share them so other communities can use them too.</p>
-      <div class="btns">
-        <a class="btn solid" href="/work">See the work</a>
-        <a class="btn" href="/press">Press & speaking</a>
-      </div>
+      <h1>Taking care of people. Working for a better world.</h1>
+      <p class="lede">I'm a rabbi at Central Reform Congregation in St. Louis. I stand up for trans kids and their families in Missouri, I lead a congregation that sings, and I build the prayerbooks and software we use. It is all the same work.</p>
+      <ul class="strands">
+        <li><a href="/justice"><strong>Justice</strong><span>Testifying in Jefferson City, and a summer camp for LGBTQ+ kids.</span></a></li>
+        <li><a href="/rabbi"><strong>Prayer & music</strong><span>Services you can sing, with the CRC House Band.</span></a></li>
+        <li><a href="/work"><strong>Things I build</strong><span>Prayerbooks, study tools and software for congregational life.</span></a></li>
+      </ul>
     </div>
     <figure>
-      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling, outdoors." widths={[480, 800, 1049]} sizes="(max-width: 860px) 100vw, 46vw" loading="eager" fetchpriority="high" />
+      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling." widths={[480, 890]} sizes="(max-width: 860px) 100vw, 46vw" loading="eager" fetchpriority="high" />
       <figcaption class="nameplate"><strong>Rabbi Daniel Bogard</strong><span>Central Reform Congregation, St. Louis</span></figcaption>
     </figure>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Justice" he="צדק" />
+      <div>
+        <p class="standfirst">Missouri is our home.</p>
+        <p class="lede">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
+        <p><a class="more" href="/justice">The advocacy, and the camp</a></p>
+      </div>
+    </div>
   </section>
 
   <section class="section">
@@ -86,17 +98,6 @@ const outlets = [...new Set(PRESS.map((p) => p.outlet))];
         <p class="standfirst">The tools are new. The questions are old.</p>
         <p class="lede">Almost everything here was built in conversation with an AI model. That has made me a teacher of other clergy and Jewish educators who want to do the same, and a participant in the argument about where these tools belong in religious life.</p>
         <p><a class="more" href="/ai">How I use it, what I teach, and my rules</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap grid">
-      <Margin label="Justice" he="צדק" />
-      <div>
-        <p class="standfirst">Missouri is our home.</p>
-        <p class="lede">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
-        <p><a class="more" href="/justice">The advocacy, and the camp</a></p>
       </div>
     </div>
   </section>

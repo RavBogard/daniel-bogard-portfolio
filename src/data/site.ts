@@ -5,7 +5,7 @@ export const SITE = {
   title: "Rabbi Daniel Bogard",
   role: "Rabbi at Central Reform Congregation, St. Louis",
   description:
-    "Rabbi Daniel Bogard of Central Reform Congregation in St. Louis: prayerbooks, Torah tools, music and software built for congregational life, teaching on AI and the rabbinate, and advocacy for trans kids in Missouri.",
+    "Rabbi Daniel Bogard of Central Reform Congregation in St. Louis: advocacy for trans kids and their families in Missouri, a congregation that sings, and the prayerbooks and software he builds for congregational life.",
   // Set an address here and a contact link appears on the Press page and in the footer.
   email: "",
   crc: "https://www.centralreform.org",
@@ -20,9 +20,9 @@ export const SOCIAL = [
 
 export const NAV = [
   { href: "/rabbi", label: "Rabbi" },
+  { href: "/justice", label: "Justice" },
   { href: "/work", label: "Work" },
   { href: "/ai", label: "AI & the rabbinate" },
-  { href: "/justice", label: "Justice" },
   { href: "/press", label: "Press & speaking" },
 ];
 

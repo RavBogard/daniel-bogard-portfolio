@@ -4,7 +4,7 @@ import { SITE, NAV, SOCIAL } from "../data/site";
 
 interface Props { title?: string; description?: string; current?: string; }
 const { title, description = SITE.description, current = "" } = Astro.props;
-const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · A rabbi who builds`;
+const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · Central Reform Congregation, St. Louis`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL("/og-image.png", Astro.site);
 ---
