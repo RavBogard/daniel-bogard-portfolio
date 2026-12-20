@@ -1,0 +1,69 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Margin from "../components/Margin.astro";
+import { PRESS } from "../data/site";
+const press = PRESS.filter((p) => p.topic === "justice");
+const civic = (await getCollection("projects")).filter((p) => ["promo-dashboard", "missouri-election"].includes(p.id));
+---
+<Base title="Justice" current="/justice" description="Rabbi Daniel Bogard's advocacy for trans kids and their families in Missouri, and Camp Indigo Point, the summer camp he co-founded for LGBTQ+ youth.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="label gold">Justice</p>
+      <div class="title-row"><h1>Missouri is our home.</h1><span class="he" lang="he" aria-hidden="true">צדק</span></div>
+      <hr class="rule" />
+      <p class="lede">I'm a rabbi and the parent of a trans kid. When Missouri's legislature began writing laws about children like mine, I started driving to Jefferson City to tell them who they were talking about.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Testimony" />
+      <div class="prose">
+        <p>From 2022 through 2024 I testified against bill after bill aimed at trans young people: bans on health care, on sports, on which bathroom a child may use. In 2023 alone I made the trip a dozen times. I spoke as a father, and as a rabbi whose tradition does not agree that these laws protect anyone.</p>
+        <p>Religious freedom belongs to families like ours too. That testimony has since been cited in legal scholarship on gender-affirming care and the free exercise of religion.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap grid">
+      <Margin label="Camp Indigo Point" />
+      <div class="prose">
+        <h2 style="margin-top:0">A summer where nobody has to explain themselves.</h2>
+        <p>In 2022, with Shira Berkowitz, I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. It is an ordinary summer camp, and that is the point.</p>
+        <p>The camp has filled every summer since.</p>
+        <p><a class="more" href="https://www.campindigopoint.org">campindigopoint.org</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Also" />
+      <div class="trio">
+        <div class="item">
+          <h3>Keshet's Landres Courage for Dignity Award</h3>
+          <p>Received in 2023 with Rabbi Karen Kriger Bogard, for our family's advocacy.</p>
+        </div>
+        {civic.map((p) => (
+          <div class="item">
+            <h3>{p.data.title}</h3>
+            <p>{p.data.tagline} <a href={`/work/${p.id}`}>More.</a></p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Coverage" />
+      <ul class="press-list">
+        {press.map((p) => (
+          <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,60 @@
+---
+import { Image } from "astro:assets";
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { AREAS } from "../../data/site";
+
+export async function getStaticPaths() {
+  const projects = await getCollection("projects");
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}
+const { project } = Astro.props;
+const { Content } = await render(project);
+const d = project.data;
+const area = AREAS.find((a) => a.id === d.area);
+const isPage = d.image && d.image.height > d.image.width;
+---
+<Base title={d.title} current="/work" description={d.tagline}>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="label gold"><a href={`/work#${d.area}`} style="text-decoration:none">Work · {area?.name}</a></p>
+      <div class="title-row"><h1>{d.title}</h1><span class="he" lang="he" aria-hidden="true">{area?.he}</span></div>
+      <hr class="rule" />
+      <p class="lede">{d.tagline}</p>
+      <p class="status-line">{d.status}</p>
+      {(d.url || d.repo) && (
+        <div class="btns">
+          {d.url && <a class="btn solid" href={d.url}>{d.urlLabel ?? "Visit"}</a>}
+          {d.repo && <a class="btn" href={d.repo}>Source on GitHub</a>}
+        </div>
+      )}
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <div class:list={["project-body", { solo: !d.image }]}>
+        <div class="prose"><Content /></div>
+        {d.image && (
+          <figure>
+            <div class={isPage ? "page-img" : "shot"}>
+              <Image src={d.image} alt={d.imageAlt ?? ""} widths={[480, 800, 1200]} sizes="(max-width: 860px) 92vw, 480px" />
+            </div>
+            {d.imageCaption && <figcaption>{d.imageCaption}</figcaption>}
+          </figure>
+        )}
+      </div>
+    </div>
+  </section>
+
+  {d.facts.length > 0 && (
+    <section class="section plain" style="padding-top:0">
+      <div class="wrap">
+        <dl class="facts">
+          {d.facts.map((f) => <div><dt class="label">{f.k}</dt><dd>{f.v}</dd></div>)}
+        </dl>
+        <p style="margin-top:2rem"><a class="more" href="/work">All projects</a></p>
+      </div>
+    </section>
+  )}
+</Base>

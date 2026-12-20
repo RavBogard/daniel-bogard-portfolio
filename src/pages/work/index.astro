@@ -1,0 +1,48 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { AREAS } from "../../data/site";
+
+const all = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Work" current="/work" description="Prayerbooks, Torah tools, music software, a pastoral care app and election forecasts built by Rabbi Daniel Bogard, organized by what each one is for.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="label gold">The work</p>
+      <div class="title-row"><h1>Things I made because we needed them.</h1><span class="he" lang="he" aria-hidden="true">מלאכה</span></div>
+      <hr class="rule" />
+      <p class="lede">{all.length} projects, grouped by what they are for. Nearly all of them are in use at Central Reform Congregation, and most are open for other communities to take. Each one says plainly where it stands.</p>
+    </div>
+  </header>
+
+  {AREAS.map((area) => {
+    const items = all.filter((p) => p.data.area === area.id);
+    return items.length > 0 && (
+      <section class="section" id={area.id}>
+        <div class="wrap">
+          <div class="area-head"><h2>{area.name}</h2><span class="he" lang="he" aria-hidden="true">{area.he}</span></div>
+          <p class="area-blurb">{area.blurb}</p>
+          <div class="rows">
+            {items.map((p) => (
+              <a class="row" href={`/work/${p.id}`}>
+                <h3>{p.data.title}</h3>
+                <p>{p.data.tagline}</p>
+                <span class="status">{p.data.status}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  })}
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="prose">
+        <h2 style="margin-top:0">A note on how these are made</h2>
+        <p>I'm a rabbi, not a software engineer. These were built in conversation with AI models, mostly Claude, with me deciding what the thing should do and checking that it does. Many of them also connect back to Claude, so that planning a service or asking who needs a call can happen in plain language.</p>
+        <p><a class="more" href="/ai">More on that, and the rules I keep</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

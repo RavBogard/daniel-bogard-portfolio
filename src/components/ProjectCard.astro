@@ -1,0 +1,14 @@
+---
+import { AREAS } from "../data/site";
+const { project } = Astro.props;
+const area = AREAS.find((a) => a.id === project.data.area);
+---
+<a class="card" href={`/work/${project.id}`}>
+  <div class="top">
+    <span class="label gold">{area?.name}</span>
+    <span class="he" lang="he" aria-hidden="true">{area?.he}</span>
+  </div>
+  <h3>{project.data.title}</h3>
+  <p>{project.data.tagline}</p>
+  <span class="status">{project.data.status}</span>
+</a>

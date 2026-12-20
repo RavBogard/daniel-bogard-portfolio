@@ -1,0 +1,10 @@
+---
+// The outside-margin label for a section, after the prayerbook's wayfinding margin.
+interface Props { label: string; he?: string; }
+const { label, he } = Astro.props;
+---
+<div class="margin">
+  <span class="tick" aria-hidden="true"></span>
+  <span class="label">{label}</span>
+  {he && <span class="he" lang="he">{he}</span>}
+</div>
