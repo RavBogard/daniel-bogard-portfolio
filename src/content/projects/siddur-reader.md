@@ -10,4 +10,4 @@ facts:
     v: Offline, with no account
 ---
 
-This is Shirei Tfilah on a phone. You choose the service you're joining and read along on the screen, and the page numbers match the printed book. Once it has loaded it works with no signal, which matters in a sanctuary. You don't need an account.
+Shirei Tfilah on a phone. Choose the service and read along, with page numbers that match the printed book. Once loaded it works with no signal and no account.

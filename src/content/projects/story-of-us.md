@@ -14,6 +14,6 @@ facts:
     v: Central Reform Congregation with the Jewish Federation of Peoria
 ---
 
-There are two usual ways to tell the Jewish story. The inside way starts with Abraham and Sarah and is mostly mythology. The academic way has the history and none of the meaning. This course tries to hold both, starting with the first people who thought of themselves as "us" and going up to now.
+A twenty-chapter course on the Jewish story, from the first people who thought of themselves as "us" to now. It combines the traditional telling with the academic history.
 
-The site is built around the twenty chapters. After each class the recording, slides, texts and notes go up under its chapter, so someone who joins in March can find their way back to January.
+After each class the recording, slides, texts and notes go up under its chapter. The next cycle runs Tuesdays on Zoom, January 12 through June 1, 2027, and is free.

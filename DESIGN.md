@@ -9,17 +9,17 @@ The site should give a sense of one person. A visitor should leave remembering h
 
 ## Colour
 
-Deep green is the ground he stands on, not an accent. White and a pale sage wash alternate between sections; there is no pure black.
+Cobalt blue is the ground he stands on, not an accent. White and a pale blue wash alternate between sections; there is no pure black. (The CSS token names still say "green".)
 
 | Token | Light | Use |
 | --- | --- | --- |
 | `--paper` | `#FFFFFF` | Page |
-| `--wash` | `#E9F0EA` | Alternate bands, page heads |
-| `--ink` | `#11201A` | Text |
-| `--ink-2` | `#44524B` | Statuses and captions only |
-| `--green` | `#0E4D34` | Hero, one band per page, footer |
-| `--accent-ink` | `#0E5C3B` | Links, large Hebrew words |
-| `--on-green` | `#F3F7F2` | Text on green |
+| `--wash` | `#EEF1FB` | Alternate bands, page heads |
+| `--ink` | `#10131F` | Text |
+| `--ink-2` | `#454A5C` | Statuses and captions only |
+| `--green` | `#1B3FD1` | Hero, one band per page, footer |
+| `--accent-ink` | `#1B3FD1` | Links, large Hebrew words |
+| `--on-green` | `#FFFFFF` | Text on the blue |
 
 Dark mode has its own values for each token in `src/styles/global.css`.
 
@@ -32,8 +32,8 @@ Dark mode has its own values for each token in `src/styles/global.css`.
 
 ## Layout
 
-- Home opens on a full-width green band with his name and introduction on the left and his cut-out portrait on the right, head breaking above the band.
-- Sections differ in shape: split, wide with a hanging Hebrew word, paired, on white, wash or green.
+- Home opens on a full-width blue band with his name and introduction on the left and his cut-out portrait on the right, head breaking above the band.
+- Sections differ in shape: split, wide with a hanging Hebrew word, paired, on white, wash or blue.
 - The prayerbook page is shown large and slightly rotated, overlapping the band below it.
 - Lists are hairline rows, not cards.
 
@@ -43,4 +43,4 @@ On load the portrait rises into place. Off under reduced motion. Nothing else mo
 
 ## Voice
 
-Copy is first person and spoken, modelled on his testimony and sermons. No slogans, no tidy three-part lists, no headings that sum him up. Press bios are third person.
+Short and factual. Say what he does and what a thing is, then stop. No slogans, no musing, no chattiness. The home headline is his name. Press bios are third person.

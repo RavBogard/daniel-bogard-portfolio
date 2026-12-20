@@ -18,8 +18,8 @@ facts:
     v: Published under my own name. Not a project of the congregation
 ---
 
-Most American Jews care about Israeli elections and find them impossible to follow. This was my attempt at the site I wanted to read. It tells you who the parties are and what the polls say, which coalitions are arithmetically possible, and what is likely to happen.
+An English-first guide to Israel's 2026 election: the parties, the polls, the coalitions that are arithmetically possible, and a forecast. Every number has a source and a date.
 
-Every number has a source and a date. The forecast runs 50,000 simulated elections, and the method is published along with a backtest against past results. On election night the site recorded the Central Elections Committee's count every five minutes and updated as the results came in.
+The forecast runs 50,000 simulated elections, with a published method and a backtest against past results. On election night the site recorded the Central Elections Committee's count every five minutes.
 
-There is a daily briefing drafted with AI, and it has one hard rule. Every sentence needs a source, and if the sources can't be verified, nothing gets published that day.
+The daily briefing is drafted with AI. Every sentence needs a source, and if the sources can't be verified, nothing is published that day.

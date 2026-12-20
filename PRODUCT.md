@@ -80,4 +80,4 @@ Readable by older congregants on a phone. Text contrast at least 4.5:1, keyboard
 - After ten seconds a visitor should remember the person.
 - The site is wrong if it feels too precious or too tech.
 - His face stays in the first screen.
-- Current direction: deep green ground, large Hebrew letterforms, his own spoken voice. See DESIGN.md.
+- Current direction: cobalt ground, large Hebrew letterforms, short factual copy. He is an activist for trans kids, abortion rights, public education and anti-racism, and a musician. See DESIGN.md.

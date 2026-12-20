@@ -1,7 +1,7 @@
 ---
 title: The Haftarah sheet
 area: torah
-tagline: A weekly study sheet for the haftarah, laid out like a critical edition, with three kinds of commentary.
+tagline: A weekly haftarah study sheet, laid out like a critical edition, with three kinds of commentary.
 status: Published weekly for CRC's study group
 year: "2026"
 url: https://haftarah.centralreform.org
@@ -20,6 +20,6 @@ facts:
     v: Each trope phrase in its own color
 ---
 
-Every week our adult study group reads the haftarah, the reading from the Prophets that goes with the Torah portion, and this is the sheet on the table. The Hebrew has its cantillation marks and sits beside the JPS English. The commentary comes in three kinds, so the rabbis of the midrash, modern readers and historians each get to speak.
+The sheet CRC's adult study group reads from each week. The Hebrew, with cantillation marks, sits beside the JPS English, with traditional, modern and historical-critical commentary. Published as a printed sheet and a web reader.
 
-I put each week's sheet together in one short sitting with Claude and Sefaria. I choose and approve every entry. Any summary that was drafted with Claude is marked that way and gets read before printing, and the historical notes can only cite a fixed bibliography.
+I assemble each sheet with Claude and Sefaria, and I choose and approve every entry. Summaries drafted with Claude are marked and read before printing. Historical notes cite only a fixed bibliography.

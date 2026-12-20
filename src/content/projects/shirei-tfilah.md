@@ -21,10 +21,10 @@ facts:
     v: CC BY-NC-SA 4.0
 ---
 
-*Shirei Tfilah* means "songs of prayer," and it is the family of prayerbooks we use at Central Reform Congregation. Every line of Hebrew is fully pointed, with all its vowels, and sits beside a transliteration you can sing from. The English translations are new. The footnotes teach as you go, and on the outside edge of each page a margin tells a latecomer where we are in the service.
+*Shirei Tfilah* means "songs of prayer." It is the family of prayerbooks used at Central Reform Congregation. Every line of Hebrew is fully pointed and sits beside a singable transliteration. The English translations are new, the footnotes teach, and a margin on each page tells a latecomer where we are in the service.
 
-There are three volumes, for Friday night, Shabbat morning and Rosh Hashanah (that one is the machzor, the High Holy Day prayerbook). They share one template, down to the palette and the margin, so a congregation that learns to read one can read them all. Adding a fourth book is one entry in a file.
+Three volumes: Friday night, Shabbat morning, and a Rosh Hashanah machzor. They share one template, and a fourth book is one entry in a file.
 
-The books are built by a program, and the build is strict. Before a PDF is released, automated checks look for text that overflows its box, ink outside the trim, missing fonts, and any page that has changed since the last approved printing.
+The books are built by a program. Before a PDF is released, automated checks look for text that overflows its box, ink outside the trim, missing fonts, and any page changed since the last approved printing.
 
-I published it so other communities can fork it. The repository has a guide in which Claude interviews a congregation about its customs before changing a word. Texts licensed only to CRC are kept out of the public edition.
+Published for other communities to fork. The repository has a guide in which Claude interviews a congregation about its customs before changing a word. Texts licensed only to CRC are kept out of the public edition.

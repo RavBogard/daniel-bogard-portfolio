@@ -12,4 +12,4 @@ facts:
     v: Come sing. Come play. Come listen.
 ---
 
-This is the website for Central Reform Congregation's Week of Music. Visiting Jewish musicians join the CRC House Band for concerts, workshops and services. This is its second year, and a compilation recorded during the first year is on its way.
+The website for Central Reform Congregation's Week of Music: concerts, workshops and services with visiting Jewish musicians and the CRC House Band. Now in its second year. A compilation recorded during the first year is forthcoming.

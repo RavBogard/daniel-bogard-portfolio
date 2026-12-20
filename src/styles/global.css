@@ -2,23 +2,23 @@
 @import "@fontsource-variable/archivo/wght.css";
 @import "@fontsource-variable/frank-ruhl-libre/wght.css";
 
-/* Green room, big letters.
+/* Cobalt ground, big letters. (Token names still say "green".)
    Schibsted Grotesk for the two biggest heading levels, Archivo for everything read,
    Frank Ruhl Libre for Hebrew (the face of a printed prayerbook). */
 :root {
   --paper: #ffffff;
-  --wash: #e9f0ea;
-  --ink: #11201a;
-  --ink-2: #44524b;
-  --green: #0e4d34;
-  --green-lift: #1a6646;
-  --accent-ink: #0e5c3b;
-  --spark: #d7f06a;
-  --on-green: #f3f7f2;
-  --on-green-2: #c9dad0;
-  --hair: #cfdad2;
-  --btn: #0e4d34;
-  --btn-ink: #f3f7f2;
+  --wash: #eef1fb;
+  --ink: #10131f;
+  --ink-2: #454a5c;
+  --green: #1b3fd1;
+  --green-lift: #3558e6;
+  --accent-ink: #1b3fd1;
+  --spark: #ffe45c;
+  --on-green: #ffffff;
+  --on-green-2: #d5dcfa;
+  --hair: #d3d8e8;
+  --btn: #1b3fd1;
+  --btn-ink: #ffffff;
 
   --display: "Schibsted Grotesk Variable", "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
   --sans: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
@@ -32,16 +32,16 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0c1511;
-    --wash: #13211a;
-    --ink: #eaf1ec;
-    --ink-2: #a9b8af;
-    --green: #12402d;
-    --green-lift: #1b5a3e;
-    --accent-ink: #8fe0b4;
-    --hair: #26372d;
-    --btn: #8fe0b4;
-    --btn-ink: #0c1511;
+    --paper: #0d1019;
+    --wash: #151a2b;
+    --ink: #eceef6;
+    --ink-2: #a9afc4;
+    --green: #1a37b0;
+    --green-lift: #2f4fd0;
+    --accent-ink: #9db2ff;
+    --hair: #262c42;
+    --btn: #9db2ff;
+    --btn-ink: #0d1019;
   }
 }
 
@@ -106,8 +106,8 @@ figcaption { margin-top: var(--s2); }
 .site-nav a[aria-current="page"] { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .45em; }
 
 /* Bands */
-.green { background: var(--green); color: var(--on-green); --ink: var(--on-green); --ink-2: var(--on-green-2); --accent-ink: var(--spark); --hair: rgb(243 247 242 / .22); --btn: var(--spark); --btn-ink: #11201a; }
-.green ::selection { background: var(--spark); color: #11201a; }
+.green { background: var(--green); color: var(--on-green); --ink: var(--on-green); --ink-2: var(--on-green-2); --accent-ink: var(--spark); --hair: rgb(243 247 242 / .22); --btn: var(--spark); --btn-ink: #10131f; }
+.green ::selection { background: var(--spark); color: #10131f; }
 .green a { color: var(--on-green); text-decoration-color: var(--spark); }
 .green a:hover { color: var(--spark); }
 .green :focus-visible { outline-color: var(--spark); }

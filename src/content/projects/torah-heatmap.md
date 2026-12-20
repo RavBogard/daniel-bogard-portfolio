@@ -17,6 +17,6 @@ facts:
     v: eJewishPhilanthropy and the St. Louis Jewish Light
 ---
 
-I wanted to see which verses Jews have argued about most. Open any parasha (a weekly Torah portion) and you can see where two thousand years of commentators crowded in and where they hurried past. The counts come from Sefaria, and every verse links through to its sources there.
+A map of which Torah verses have drawn the most commentary. Open any parasha to see where two thousand years of commentators concentrated. The counts come from Sefaria, and every verse links to its sources there.
 
 The first version took one short sitting to build.
