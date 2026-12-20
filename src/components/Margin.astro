@@ -1,9 +1,7 @@
 ---
-// A section's name, set beside its content.
+// A section's name as a real heading, with its Hebrew word set large beside it.
 interface Props { label: string; he?: string; }
 const { label, he } = Astro.props;
 ---
-<div class="side">
-  <h2 class="dept">{label}</h2>
-  {he && <span class="he" lang="he" aria-hidden="true">{he}</span>}
-</div>
+<h2>{label}</h2>
+{he && <span class="word he" lang="he" aria-hidden="true">{he}</span>}

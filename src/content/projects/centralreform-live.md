@@ -1,7 +1,7 @@
 ---
 title: centralreform.live
 area: music
-tagline: The music platform our band plays from. Charts, setlists and monitor mixes, with services planned in conversation with Claude.
+tagline: Charts and setlists for CRC's band, and what the players read from on stage.
 status: In use every week
 year: "2026"
 url: https://www.centralreform.live
@@ -18,8 +18,6 @@ facts:
     v: More than 140 tools for setlists, charts, scheduling and mixes
 ---
 
-Every Shabbat service at CRC has a setlist: which melody for each prayer, in which key, with which musicians. This is where that lives. It holds the congregation's chart library, builds the setlist, and puts the right chart in front of each player on an iPad, with or without wifi.
+The chart library and setlist builder for Central Reform Congregation's services. On stage it puts the right chart on each player's iPad, with or without wifi. The CRC House Band and service leaders use it every week.
 
-I plan most services by talking with Claude. I ask for Friday night, it drafts the service from what we usually do, reads back only the parts that need a decision, and waits for a yes before anything is saved. The connector is designed to stage and confirm, never to quietly commit a thirty-row service on its own.
-
-It also reaches the sound board. A small bridge app talks to the room's digital mixer, so each musician can set their own monitor mix from their iPad without anyone opening a port on the building's network.
+I plan most services through a Claude connector. It drafts the setlist from what we usually do and saves nothing until I confirm. A bridge app to the room's digital mixer lets musicians set their own monitor mix from their iPads.

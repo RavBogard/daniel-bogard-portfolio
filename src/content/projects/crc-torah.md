@@ -1,7 +1,7 @@
 ---
 title: CRC Torah
 area: torah
-tagline: Weekly Torah study and chanting for everyone, with a workspace for b'nei mitzvah students, families and tutors.
+tagline: Study and chant the weekly Torah reading, with a workspace for b'nei mitzvah students, families and tutors.
 status: Public beta
 year: "2026"
 url: https://torah.centralreform.org
@@ -18,8 +18,6 @@ facts:
     v: Automated checks keep licensed text and student data out of the code
 ---
 
-A public site for learning the week's Torah reading: the text with commentary from Sefaria on each verse, reference recordings that highlight every word as it is chanted, a tikkun view for practicing without vowels, and booklets you can print.
+A public site for the weekly Torah reading. Each verse has Sefaria commentary beside it and a reference recording that highlights every word as it is chanted. There is a tikkun view for practicing without vowels, and printable booklets. Behind the sign-in, a b'nei mitzvah workspace shows the student, parents, tutor and rabbi the same portion and the same progress.
 
-Behind sign-in there is a workspace for b'nei mitzvah preparation, where a student, their parents, their tutor and the rabbi can all see the same portion and the same progress.
-
-Two parts are still in the workshop, and the site says so. Study guides for every reading were drafted with Claude and are labeled as not yet reviewed. A trope engine that works out the chant from the cantillation marks, using published melody tables, exists in the code. Its output is not released until I have listened to it.
+In public beta. Two parts are unfinished and labeled on the site. The study guides were drafted with Claude and are marked as not yet reviewed. The trope engine works out the chant from the cantillation marks using published melody tables, and I release none of its output until I have listened to it.

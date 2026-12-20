@@ -1,41 +1,46 @@
 # Design
 
-The site is a magazine profile of one person. A visitor should leave remembering him, so his photograph and his name open the home page and everything else stays plain.
+The site should give a sense of one person. A visitor should leave remembering him, so his face and his own words open the home page.
 
 ## What it must not be
 
-- Too precious: no cream paper, no bookish serif, no gold rules, no ornament.
+- Too precious: no cream paper, no bookish Latin serif, no gold rules.
 - Too tech: no dark dashboards, no monospace, no gradient or glass.
 
 ## Colour
 
-White page, near-black ink, one deep green. Green backs the opening photograph and marks the name on the photograph, links, dates and Hebrew section words. One black band per page carries the section that most needs attention; the footer is the same black. Dark mode swaps page and ink and turns the band light.
+Cobalt blue is the ground he stands on, not an accent. White and a pale blue wash alternate between sections; there is no pure black. (The CSS token names still say "green".)
 
 | Token | Light | Use |
 | --- | --- | --- |
-| `--paper` | `#ffffff` | Page |
-| `--ink` | `#121110` | Text, rules, buttons |
-| `--ink-2` | `#57524c` | Secondary text |
-| `--accent` | `#0f6b3f` | Photo panel, underlines, selection, focus |
-| `--accent-ink` | `#0c5c36` | Green text on white |
+| `--paper` | `#FFFFFF` | Page |
+| `--wash` | `#EEF1FB` | Alternate bands, page heads |
+| `--ink` | `#10131F` | Text |
+| `--ink-2` | `#454A5C` | Statuses and captions only |
+| `--green` | `#1B3FD1` | Hero, one band per page, footer |
+| `--accent-ink` | `#1B3FD1` | Links, large Hebrew words |
+| `--on-green` | `#FFFFFF` | Text on the blue |
+
+Dark mode has its own values for each token in `src/styles/global.css`.
 
 ## Type
 
-- Archivo Variable for everything. Headlines use its narrow width (70%) at weight 800 with tight leading; running text uses the normal width.
-- Heebo Variable for Hebrew, bold.
-- No small uppercase labels above headings. A section is named once, in the left column, as a real heading.
+- Schibsted Grotesk for h1 and h2 only.
+- Archivo at normal width for text and small headings.
+- Frank Ruhl Libre for Hebrew, set large. It is the one ornament, and it echoes the prayerbooks.
+- No small uppercase labels above headings.
 
 ## Layout
 
-- Home opens with his cut-out portrait standing on a green panel that runs to the right edge of the page, with a black nameplate overlapping it. The copy names the three strands of his work, justice first. On a phone the photograph comes first.
-- Sections start with a 3px black rule, the section name on the left and the content beside it.
-- Lists of projects and press are ruled rows, not cards.
-- Square corners throughout. The only shadow is under the prayerbook page, because it is a picture of a sheet of paper.
+- Home opens on a full-width blue band with his name and introduction on the left and his cut-out portrait on the right, head breaking above the band.
+- Sections differ in shape: split, wide with a hanging Hebrew word, paired, on white, wash or blue.
+- The prayerbook page is shown large and slightly rotated, overlapping the band below it.
+- Lists are hairline rows, not cards.
 
 ## Motion
 
-One moment: the portrait rises in and the nameplate slides on. Both are off under reduced motion.
+On load the portrait rises into place. Off under reduced motion. Nothing else moves.
 
-## Photographs
+## Voice
 
-The site depends on photographs of him. Today there are two portraits; pictures of him leading, teaching and singing should replace or join it as they arrive.
+Short and factual. Say what he does and what a thing is, then stop. No slogans, no musing, no chattiness. The home headline is his name. Press bios are third person.

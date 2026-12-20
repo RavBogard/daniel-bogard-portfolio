@@ -6,44 +6,59 @@ import { PRESS } from "../data/site";
 const press = PRESS.filter((p) => p.topic === "justice");
 const civic = (await getCollection("projects")).filter((p) => ["promo-dashboard", "missouri-election"].includes(p.id));
 ---
-<Base title="Justice" current="/justice" description="Rabbi Daniel Bogard's advocacy for trans kids and their families in Missouri, and Camp Indigo Point, the summer camp he co-founded for LGBTQ+ youth.">
+<Base title="Justice" current="/justice" description="Rabbi Daniel Bogard's activism for trans kids and their families in Missouri, abortion rights, public education and anti-racism, his law review writing on religious liberty, and Camp Indigo Point.">
   <header class="page-head">
     <div class="wrap">
-      <div class="title-row"><h1>Missouri is our home.</h1><span class="he" lang="he" aria-hidden="true">צדק</span></div>
-      <hr class="rule" />
-      <p class="lede">I'm a rabbi and the parent of a trans kid. When Missouri's legislature began writing laws about children like mine, I started driving to Jefferson City to tell them who they were talking about.</p>
+      <h1>Missouri is our home.</h1>
+      <span class="word he" lang="he" aria-hidden="true">צדק</span>
+      <div class="head-body"><p class="lede">Rabbi and parent of a trans kid. Activist for trans kids and their families in Missouri, and for abortion rights, public education and anti-racism.</p></div>
     </div>
   </header>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec split">
       <Margin label="Testimony" />
-      <div class="prose">
-        <p>From 2022 through 2024 I testified against bill after bill aimed at trans young people: bans on health care, on sports, on which bathroom a child may use. In 2023 alone I made the trip a dozen times. I spoke as a father, and as a rabbi whose tradition does not agree that these laws protect anyone.</p>
-        <p>Religious freedom belongs to families like ours too. That testimony has since been cited in legal scholarship on gender-affirming care and the free exercise of religion.</p>
+      <div class="sec-body prose">
+        <p>Since 2022 I have testified in Jefferson City against bills aimed at trans young people: bills on health care, school sports and bathrooms. In 2023 I made the trip a dozen times.</p>
+        <p>I testify as a dad and as a rabbi. I ask the legislature to leave my family alone, and I argue that religious freedom belongs to families like ours too.</p>
+        <p>My activism also covers abortion rights, public education and anti-racism.</p>
       </div>
     </div>
   </section>
 
-  <section class="section tint">
-    <div class="wrap grid">
+  <section class="section wash">
+    <div class="wrap sec split">
+      <Margin label="In the law reviews" />
+      <div class="sec-body duo">
+        <div class="item">
+          <h3>The Free Exercise Right to Life</h3>
+          <p>Co-authored with David A. Carrillo and Allison G. Macbeth. 104 Boston University Law Review Online 19 (2024). It argues that the Free Exercise Clause can protect abortion access as a matter of religious liberty, including for Jews whose tradition permits or requires abortion in some cases. <a href="https://www.bu.edu/bulawreview/files/2024/05/CARILLO.pdf">Read the article.</a></p>
+        </div>
+        <div class="item">
+          <h3>The Free Exercise Clause in Transition</h3>
+          <p>Georgetown Law Journal, 2024. An article about me, on religious challenges to state bans on gender-affirming care. <a href="https://www.law.georgetown.edu/georgetown-law-journal/in-print/volume-112/volume-112-issue-3-march-2024/the-free-exercise-clause-in-transition-examining-religious-challenges-to-state-bans-on-gender-affirming-care/">Read the article.</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section green">
+    <div class="wrap sec split">
       <Margin label="Camp Indigo Point" />
-      <div class="prose">
-        <p class="standfirst">A summer where nobody has to explain themselves.</p>
-        <p>In 2022, with Shira Berkowitz, I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. It is an ordinary summer camp, and that is the point.</p>
-        <p>The camp has filled every summer since.</p>
+      <div class="sec-body prose">
+        <p>In 2022 Shira Berkowitz and I co-founded Camp Indigo Point, a sleepaway camp for LGBTQ+ kids and teens. It has filled every summer since.</p>
         <p><a class="more" href="https://www.campindigopoint.org">campindigopoint.org</a></p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec wide">
       <Margin label="Also" />
-      <div class="trio">
+      <div class="sec-body trio ticked">
         <div class="item">
           <h3>Keshet's Landres Courage for Dignity Award</h3>
-          <p>Received in 2023 with Rabbi Karen Kriger Bogard, for our family's advocacy.</p>
+          <p>Awarded in 2023 to my wife, Rabbi Karen Kriger Bogard, and me, for our family's advocacy.</p>
         </div>
         {civic.map((p) => (
           <div class="item">
@@ -56,9 +71,9 @@ const civic = (await getCollection("projects")).filter((p) => ["promo-dashboard"
   </section>
 
   <section class="section">
-    <div class="wrap grid">
+    <div class="wrap sec wide">
       <Margin label="Coverage" />
-      <ul class="press-list">
+      <ul class="sec-body press-list">
         {press.map((p) => (
           <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
         ))}

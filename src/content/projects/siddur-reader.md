@@ -10,4 +10,4 @@ facts:
     v: Offline, with no account
 ---
 
-The digital companion to Shirei Tfilah. Choose the service you are joining and read along on screen, with page numbers that match the printed book. Once loaded it works with no signal, which matters in a sanctuary.
+Shirei Tfilah on a phone. Choose the service and read along, with page numbers that match the printed book. Once loaded it works with no signal and no account.

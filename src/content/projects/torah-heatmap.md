@@ -1,7 +1,7 @@
 ---
 title: Torah Heatmap
 area: torah
-tagline: Which verses have Jews argued about most? A map of the Torah by how much commentary each verse has drawn.
+tagline: A map of the Torah by how much commentary each verse has drawn.
 status: Live
 year: "2025"
 url: https://torahheatmap.org
@@ -17,6 +17,6 @@ facts:
     v: eJewishPhilanthropy and the St. Louis Jewish Light
 ---
 
-Open any parasha and see at a glance where two thousand years of commentators crowded in and where they hurried past. Every verse links through to its sources on Sefaria.
+A map of which Torah verses have drawn the most commentary. Open any parasha to see where two thousand years of commentators concentrated. The counts come from Sefaria, and every verse links to its sources there.
 
 The first version took one short sitting to build.

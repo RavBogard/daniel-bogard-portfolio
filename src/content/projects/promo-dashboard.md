@@ -12,6 +12,6 @@ facts:
     v: Official record, sourced background, and votes on tracked bills
 ---
 
-Advocates walk into a legislator's office knowing less than they should. This gives PROMO's staff one page per legislator: committees and contact details from the official record, researched background where every claim links to its source, and how they voted on the bills PROMO tracks.
+A page for each Missouri legislator, built for PROMO's staff. Each has committees and contact details from the official record, researched background with a source for every claim, and votes on the bills PROMO tracks.
 
-Staff can also ask Claude about any legislator, bill or vote through a connector that never shows a person more than they could already see in the app.
+Staff can also ask Claude about any legislator, bill or vote through a connector. It shows no one more than they could already see in the app.

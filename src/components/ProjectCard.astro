@@ -5,6 +5,8 @@ const area = AREAS.find((a) => a.id === project.data.area);
 ---
 <a class="row" href={`/work/${project.id}`}>
   <h3>{project.data.title}</h3>
-  <p>{project.data.tagline}</p>
-  <span class="status">{area?.name}. {project.data.status}</span>
+  <div class="row-text">
+    <p>{project.data.tagline}</p>
+    <span class="status">{area?.name}. {project.data.status}</span>
+  </div>
 </a>

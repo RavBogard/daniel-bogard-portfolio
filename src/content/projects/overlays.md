@@ -1,7 +1,7 @@
 ---
 title: Service overlays
 area: music
-tagline: Hebrew, transliteration and English on the livestream, in step with the service.
+tagline: Graphics that put the words of the service on the livestream as it happens.
 status: Pilot at two congregations
 year: "2026"
 repo: https://github.com/RavBogard/crc-overlays
@@ -16,8 +16,8 @@ facts:
     v: Every liturgical source carries its provenance
 ---
 
-People who join services from home deserve to see the words. This puts them on the stream as broadcast graphics: lower thirds and side panels in Hebrew, transliteration and English, cued by whoever is running the booth.
+Broadcast graphics for livestreamed services: lower thirds and side panels in Hebrew, transliteration and English, cued from the booth.
 
-Each congregation gets its own workspace and its own look. Graphics are checked for fit in a real browser before they can be published, and a relay keeps the last published set available, so a database outage doesn't blank the screen in the middle of a service.
+Each congregation has its own workspace and look. Graphics are checked for fit in a real browser before they can be published, and a relay keeps the last published set available through a database outage.
 
-It is an active pilot at two congregations. Running a full staffed service from a physical control deck is still on the acceptance list, and I'd rather say that than oversell it.
+In pilot at two congregations. Running a full staffed service from a physical control deck is still on the acceptance list.

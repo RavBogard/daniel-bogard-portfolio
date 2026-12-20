@@ -1,7 +1,7 @@
 ---
 title: Chesed
 area: care
-tagline: A phone-first pastoral care app for clergy. Who to call today, who is on the care list, and what was promised.
+tagline: A pastoral care app for clergy. It opens to who needs a call today.
 status: In use by CRC clergy. Open source, with a public demo
 year: "2026"
 url: https://beit-dugma-care.vercel.app/demo
@@ -18,8 +18,8 @@ facts:
     v: MIT, with a guide for adopting it
 ---
 
-A rabbi's most important list is the one that says who is in the hospital, whose mother died a month ago, and whose yahrzeit is tomorrow. Chesed keeps that list on a phone. It opens to today: the people to remember, each with a drafted text message that is still mine to edit and send.
+A pastoral care app for clergy, in use at CRC. It opens to today's yahrzeits, shloshim, birthdays and anniversaries, each with a drafted text message to edit and send.
 
-It is built around privacy. The rules for who can see what live in one place in the code. When AI helps sort an incoming message, it sees only that message, and anything it claims that isn't in the text is thrown away.
+Access rules live in one place in the code. When AI sorts an incoming message it sees only that message, and any claim not in the text is discarded. A Claude connector answers questions such as who needs a call this week, limited to what the user is allowed to see.
 
-There is a Claude connector, so I can ask who needs a call this week and get an answer limited to what I am allowed to see. The demo uses an invented congregation, and the repository includes a plain-language guide for another synagogue to make it theirs.
+Open source under the MIT license. The demo runs on an invented congregation, and the repository includes a guide for synagogues adopting it.
