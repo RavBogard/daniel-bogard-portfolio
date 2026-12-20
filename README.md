@@ -1,6 +1,6 @@
 # danielbogard.com
 
-The personal site of Rabbi Daniel Bogard. Built with [Astro](https://astro.build); Vercel deploys every push to `main`.
+The personal site of Rabbi Daniel Bogard. Built with [Astro](https://astro.build); Vercel deploys every push to `master`.
 
 ## Changing things
 
