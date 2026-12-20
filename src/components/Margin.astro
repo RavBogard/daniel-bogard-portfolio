@@ -1,0 +1,9 @@
+---
+// A section's name, set beside its content.
+interface Props { label: string; he?: string; }
+const { label, he } = Astro.props;
+---
+<div class="side">
+  <h2 class="dept">{label}</h2>
+  {he && <span class="he" lang="he" aria-hidden="true">{he}</span>}
+</div>

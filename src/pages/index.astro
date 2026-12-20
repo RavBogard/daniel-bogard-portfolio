@@ -1,0 +1,114 @@
+---
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Margin from "../components/Margin.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import portrait from "../assets/daniel-cutout.png";
+import siddur from "../assets/siddur-31.jpg";
+import { PRESS } from "../data/site";
+
+const all = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
+const featured = all.filter((p) => p.data.featured);
+const lead = featured[0];
+const rest = featured.slice(1);
+const outlets = [...new Set(PRESS.map((p) => p.outlet))];
+---
+<Base>
+  <section class="hero">
+    <div class="copy">
+      <h1>Taking care of people. Working for a better world.</h1>
+      <p class="lede">I'm a rabbi at Central Reform Congregation in St. Louis. I stand up for trans kids and their families in Missouri, I lead a congregation that sings, and I build the prayerbooks and software we use. It is all the same work.</p>
+      <ul class="strands">
+        <li><a href="/justice"><strong>Justice</strong><span>Testifying in Jefferson City, and a summer camp for LGBTQ+ kids.</span></a></li>
+        <li><a href="/rabbi"><strong>Prayer & music</strong><span>Services you can sing, with the CRC House Band.</span></a></li>
+        <li><a href="/work"><strong>Things I build</strong><span>Prayerbooks, study tools and software for congregational life.</span></a></li>
+      </ul>
+    </div>
+    <figure>
+      <Image src={portrait} alt="Rabbi Daniel Bogard, smiling." widths={[480, 890]} sizes="(max-width: 860px) 100vw, 46vw" loading="eager" fetchpriority="high" />
+      <figcaption class="nameplate"><strong>Rabbi Daniel Bogard</strong><span>Central Reform Congregation, St. Louis</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Justice" he="צדק" />
+      <div>
+        <p class="standfirst">Missouri is our home.</p>
+        <p class="lede">I'm the parent of a trans kid in a state whose legislature keeps writing laws aimed at him. I have testified in Jefferson City year after year, and in 2022 I co-founded Camp Indigo Point, a summer camp for LGBTQ+ kids.</p>
+        <p><a class="more" href="/justice">The advocacy, and the camp</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Now" he="עכשיו" />
+      <div class="now">
+        <article>
+          <h3>The Story of Us</h3>
+          <span class="when">January 12 – June 1, 2027</span>
+          <p>A new cycle of my course on the biography of the Jewish story. Tuesdays on Zoom, free and open to everyone.</p>
+          <a class="more" href="https://storyofus.centralreform.org">storyofus.centralreform.org</a>
+        </article>
+        <article>
+          <h3>CRC Week of Music</h3>
+          <span class="when">February 13–20, 2027</span>
+          <p>Eight days of song, Shabbat and community across St. Louis, in its second year.</p>
+          <a class="more" href="https://www.weekofmusic.org">weekofmusic.org</a>
+        </article>
+        <article>
+          <h3>CCAR Task Force on AI</h3>
+          <span class="when">Since 2026</span>
+          <p>Helping the Reform rabbinate think through what these tools are for, and what they are not for.</p>
+          <a class="more" href="/ai">AI & the rabbinate</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="The work" he="מלאכה" />
+      <div>
+        <div class="feature">
+          <div>
+            <h3>{lead.data.title}</h3>
+            <p class="muted">{lead.data.tagline}</p>
+            <p>Three volumes so far: Friday night, Shabbat morning and a machzor for Rosh Hashanah. Fully pointed Hebrew, a transliteration to sing from beside every line, new translations, and a margin that tells a latecomer where we are.</p>
+            <a class="more" href={`/work/${lead.id}`}>About the prayerbooks</a>
+          </div>
+          <a class="page-img" href={`/work/${lead.id}`}>
+            <Image src={siddur} alt={lead.data.imageAlt ?? ""} widths={[480, 760, 910]} sizes="(max-width: 860px) 92vw, 500px" />
+          </a>
+        </div>
+        <div class="rows">
+          {rest.map((p) => <ProjectCard project={p} />)}
+        </div>
+        <p style="margin-top:2rem"><a class="more" href="/work">All {all.length} projects, by what they are for</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap grid">
+      <Margin label="AI & the rabbinate" />
+      <div>
+        <p class="standfirst">The tools are new. The questions are old.</p>
+        <p class="lede">Almost everything here was built in conversation with an AI model. That has made me a teacher of other clergy and Jewish educators who want to do the same, and a participant in the argument about where these tools belong in religious life.</p>
+        <p><a class="more" href="/ai">How I use it, what I teach, and my rules</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Coverage" />
+      <div>
+        <p class="outlets">{outlets.map((o) => <span>{o}</span>)}</p>
+        <p style="margin-top:1.6rem"><a class="more" href="/press">Press, bio and speaking</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

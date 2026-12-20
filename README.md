@@ -1,16 +1,32 @@
-# React + Vite
+# danielbogard.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The personal site of Rabbi Daniel Bogard. Built with [Astro](https://astro.build); Vercel deploys every push to `master`.
 
-Currently, two official plugins are available:
+## Changing things
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| To change | Edit |
+|---|---|
+| A project, or add one | `src/content/projects/<name>.md` (copy any file; the front matter is explained in `src/content.config.ts`) |
+| Press coverage, social links, contact address, navigation | `src/data/site.ts` |
+| The home page, Rabbi, AI, Justice and Press pages | `src/pages/*.astro` |
+| Colors and type | the variables at the top of `src/styles/global.css` |
+| Photos for download on the Press page | `public/press/` |
 
-## React Compiler
+A project appears on the Work page automatically. Set `featured: true` to put it on the home page, and `order` to place it.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Setting `email` in `src/data/site.ts` adds a contact link to the Press page and the footer.
 
-## Expanding the ESLint configuration
+## Running it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev      # preview at localhost:4321
+npm run build    # builds into dist/
+```
+
+## Rules the content keeps
+
+- Each project states where it really stands (in use, pilot, public beta).
+- No real congregant, student or musician data in any image.
+- Every press entry links to the piece.
+- The prayerbook page image is rendered from the public edition of Shirei Tfilah.

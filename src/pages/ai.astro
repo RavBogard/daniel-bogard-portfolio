@@ -1,0 +1,90 @@
+---
+import Base from "../layouts/Base.astro";
+import Margin from "../components/Margin.astro";
+import { PRESS } from "../data/site";
+const press = PRESS.filter((p) => p.topic === "ai" || p.topic === "tech");
+---
+<Base title="AI & the rabbinate" current="/ai" description="How Rabbi Daniel Bogard uses AI in congregational life, the rules he keeps, and what he teaches other clergy and Jewish educators.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>The tools are new. The questions are old.</h1>
+      <hr class="rule" />
+      <p class="lede">For the first time, a rabbi with an idea and no engineering team can build the thing. I have spent the last two years finding out what that makes possible in a synagogue, and teaching other clergy and educators to do it themselves.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="My rules" />
+      <div>
+        <div class="duo">
+          <div class="item">
+            <h3>A person decides.</h3>
+            <p>Nothing an AI drafts reaches a congregant until I have read it. The trope engine in CRC Torah won't publish a note of chant until I have listened to it.</p>
+          </div>
+          <div class="item">
+            <h3>Say what the machine wrote.</h3>
+            <p>Summaries drafted with Claude on the haftarah sheet are marked as such. Study guides that haven't been reviewed say so at the top.</p>
+          </div>
+          <div class="item">
+            <h3>Every claim needs a source.</h3>
+            <p>The election briefing requires a source on every sentence and publishes nothing on a day it can't verify them. Historical notes may only cite a fixed bibliography.</p>
+          </div>
+          <div class="item">
+            <h3>Private things stay private.</h3>
+            <p>In the pastoral care app, the model sees one message and nothing else about the person. Checks in the code keep student data and licensed texts out of what is shared.</p>
+          </div>
+        </div>
+        <p style="margin-top:2rem" class="muted">These aren't aspirations. Each one is enforced in the code of a project on the <a href="/work">Work</a> page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="In the field" />
+      <div class="trio">
+        <div class="item">
+          <h3>CCAR Task Force on AI</h3>
+          <p>Named in 2026 to the Central Conference of American Rabbis' new task force on artificial intelligence.</p>
+        </div>
+        <div class="item">
+          <h3>Teaching colleagues</h3>
+          <p>Since 2025 I have led sessions for rabbis, cantors and Jewish educators on working with AI, from first prompts to building their own tools.</p>
+        </div>
+        <div class="item">
+          <h3>Sinai and Synapses</h3>
+          <p>Recipient of a grant in its Deepening Jewish Education in the Digital Age program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap grid">
+      <Margin label="For your community" />
+      <div class="prose">
+        <p class="standfirst">Bring this to your staff or your board.</p>
+        <p>I work with clergy teams, educators and lay leaders who want to use these tools well. A session can cover any of these:</p>
+        <ul>
+          <li>What AI is good for in a synagogue, what it is bad for, and how to tell the difference.</li>
+          <li>A hands-on workshop where each person leaves with something they built for their own work.</li>
+          <li>Policy and ethics: privacy, attribution, and where a human has to stay in the loop.</li>
+          <li>Adopting what is already open: the prayerbooks, the care app and the overlays are all yours to fork.</li>
+        </ul>
+        <p><a class="more" href="/press#contact">Get in touch</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Coverage" />
+      <ul class="press-list">
+        {press.map((p) => (
+          <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

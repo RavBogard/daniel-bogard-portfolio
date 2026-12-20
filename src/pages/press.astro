@@ -1,0 +1,86 @@
+---
+import Base from "../layouts/Base.astro";
+import Margin from "../components/Margin.astro";
+import { PRESS, SITE, SOCIAL } from "../data/site";
+---
+<Base title="Press & speaking" current="/press" description="Bio, headshots, topics and press coverage for Rabbi Daniel Bogard.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>For journalists, hosts and anyone writing an introduction.</h1>
+      <hr class="rule" />
+    </div>
+  </header>
+
+  <section class="section plain" style="padding-top:0">
+    <div class="wrap grid">
+      <Margin label="Bio" />
+      <div class="duo">
+        <div class="bio">
+          <h3>Short bio</h3>
+          <p>Rabbi Daniel Bogard serves Central Reform Congregation in St. Louis. He builds prayerbooks, study tools and software for congregational life, teaches clergy and educators to work with AI, and is a co-founder of Camp Indigo Point, a summer camp for LGBTQ+ youth.</p>
+        </div>
+        <div class="bio">
+          <h3>Longer bio</h3>
+          <p>Rabbi Daniel Bogard has served Central Reform Congregation in St. Louis since 2018, alongside his wife, Rabbi Karen Kriger Bogard. He leads the congregation's musical Shabbat services with the CRC House Band and is the editor of Shirei Tfilah, its family of sung prayerbooks.</p>
+          <p>He builds the tools his congregation uses for prayer, Torah study, music and pastoral care, and publishes many of them for other communities. He serves on the Central Conference of American Rabbis' Task Force on Artificial Intelligence and is a Senior Rabbinic Fellow of the Shalom Hartman Institute.</p>
+          <p>The parent of a trans child, he has testified repeatedly before the Missouri legislature and co-founded Camp Indigo Point in 2022. He and Rabbi Karen Kriger Bogard received Keshet's Landres Courage for Dignity Award in 2023.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Topics" />
+      <div class="trio">
+        <div class="item"><h3>AI and religious life</h3><p>What clergy are doing with these tools, what they shouldn't, and what a congregation can now build for itself.</p></div>
+        <div class="item"><h3>Trans kids, faith and the law</h3><p>Raising a trans child in Missouri, religious freedom for families like ours, and what a camp can do.</p></div>
+        <div class="item"><h3>Prayer, music and the book in your hands</h3><p>Why a congregation should sing, and how a prayerbook can help it.</p></div>
+        <div class="item"><h3>Israel, explained</h3><p>Israeli politics for American audiences, with the numbers and without the shouting.</p></div>
+        <div class="item"><h3>The Jewish story</h3><p>How every generation of Jews has retold who we are, and why ours is as authentic as any.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="contact">
+    <div class="wrap grid">
+      <Margin label="Contact" />
+      <div class="prose">
+        {SITE.email
+          ? <p class="lede">Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+          : <p class="lede">The quickest way to reach me is a message on <a href={SOCIAL[0].url}>Instagram</a> or <a href={SOCIAL[2].url}>X</a>, or through the office at <a href={SITE.crc}>Central Reform Congregation</a>.</p>}
+        <p class="muted">Find me as @ravbogard on {SOCIAL.slice(0, 3).map((s, i) => <>{i > 0 && (i === 2 ? " and " : ", ")}<a href={s.url}>{s.name}</a></>)}.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Photos" />
+      <div>
+        <div class="kit">
+          <figure>
+            <img src="/press/rabbi-daniel-bogard.jpg" alt="Rabbi Daniel Bogard, outdoor portrait." width="860" height="860" loading="lazy" />
+            <figcaption><a href="/press/rabbi-daniel-bogard.jpg" download>Download portrait (JPG)</a></figcaption>
+          </figure>
+          <figure>
+            <img src="/press/rabbi-daniel-bogard-cutout.png" alt="Rabbi Daniel Bogard, headshot on a transparent background." width="890" height="1024" loading="lazy" />
+            <figcaption><a href="/press/rabbi-daniel-bogard-cutout.png" download>Download cutout (PNG)</a></figcaption>
+          </figure>
+        </div>
+        <p class="muted" style="margin-top:1.2rem;font-size:1rem">Photos courtesy of Daniel Bogard.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid">
+      <Margin label="Coverage" />
+      <ul class="press-list">
+        {PRESS.map((p) => (
+          <li><span class="yr">{p.year}</span><span class="outlet">{p.outlet}</span><a href={p.url}>{p.title}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

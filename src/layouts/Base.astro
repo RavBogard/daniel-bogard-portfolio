@@ -1,0 +1,54 @@
+---
+import "../styles/global.css";
+import { SITE, NAV, SOCIAL } from "../data/site";
+
+interface Props { title?: string; description?: string; current?: string; }
+const { title, description = SITE.description, current = "" } = Astro.props;
+const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · Central Reform Congregation, St. Louis`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL("/og-image.png", Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href="/">Rabbi Daniel Bogard</a>
+        <nav class="site-nav" aria-label="Main">
+          {NAV.map((n) => <a href={n.href} aria-current={current === n.href ? "page" : undefined}>{n.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-foot">
+      <div class="wrap cols">
+        <div>
+          <a class="brand" href="/">Rabbi Daniel Bogard</a>
+          <p>{SITE.role}</p>
+          {SITE.email && <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>}
+        </div>
+        <nav aria-label="Elsewhere">
+          {SOCIAL.map((s) => <a href={s.url} rel="me noopener">{s.name}</a>)}
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
